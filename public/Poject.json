@@ -1,0 +1,91 @@
+[
+  {
+    "recipe_id": 1,
+    "recipe_name": "Chicken Basil Stir Fry",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092", 
+    "short_description": "Spicy and flavorful chicken stir fry with fresh basil.",
+    "ingredients": [
+      "550g chicken",
+      "120ml soy sauce",
+      "200g basil leaf",
+      "400g mushroom"
+    ],
+    "preparation_time": "30 min",
+    "calories": "320 calories"
+  },
+  {
+    "recipe_id": 2,
+    "recipe_name": "Vegetable Pasta",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
+    "short_description": "Creamy pasta loaded with fresh vegetables.",
+    "ingredients": [
+      "200g pasta",
+      "100g bell peppers",
+      "50g mushrooms",
+      "50ml cream",
+      "20g parmesan"
+    ],
+    "preparation_time": "25 min",
+    "calories": "290 calories"
+  },
+  {
+    "recipe_id": 3,
+    "recipe_name": "Grilled Salmon",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
+    "short_description": "Perfectly grilled salmon with lemon and herbs.",
+    "ingredients": [
+      "300g salmon fillet",
+      "1 tbsp olive oil",
+      "1 tsp salt",
+      "1 tsp black pepper",
+      "Lemon slices"
+    ],
+    "preparation_time": "20 min",
+    "calories": "350 calories"
+  },
+  {
+    "recipe_id": 4,
+    "recipe_name": "Chicken Curry",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
+    "short_description": "Rich and spicy chicken curry with traditional flavors.",
+    "ingredients": [
+      "500g chicken",
+      "2 onions",
+      "3 tomatoes",
+      "2 tbsp curry powder",
+      "200ml coconut milk"
+    ],
+    "preparation_time": "45 min",
+    "calories": "400 calories"
+  },
+  {
+    "recipe_id": 5,
+    "recipe_name": "Veggie Salad",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
+    "short_description": "Fresh and healthy vegetable salad.",
+    "ingredients": [
+      "100g lettuce",
+      "50g cucumber",
+      "50g tomato",
+      "30g carrot",
+      "2 tbsp olive oil"
+    ],
+    "preparation_time": "10 min",
+    "calories": "150 calories"
+  },
+  {
+    "recipe_id": 6,
+    "recipe_name": "Mushroom Soup",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
+    "short_description": "Creamy and warm mushroom soup for any meal.",
+    "ingredients": [
+      "300g mushroom",
+      "500ml vegetable broth",
+      "50ml cream",
+      "1 onion",
+      "1 tsp salt"
+    ],
+    "preparation_time": "30 min",
+    "calories": "200 calories"
+  }
+]
